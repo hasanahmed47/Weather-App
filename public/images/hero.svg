@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="g" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#7dd3fc" />
+      <stop offset="60%" stop-color="#a5f3fc" />
+      <stop offset="100%" stop-color="#e0f2fe" />
+    </linearGradient>
+    <filter id="f" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="30" result="b" />
+      <feBlend in="SourceGraphic" in2="b" />
+    </filter>
+  </defs>
+
+  <rect width="100%" height="100%" fill="url(#g)" />
+
+  <!-- stylized sun -->
+  <g transform="translate(1300,170)">
+    <circle r="70" fill="#ffd166" />
+    <circle r="110" fill="#ffd166" opacity="0.12" />
+  </g>
+
+  <!-- gentle hills -->
+  <path d="M0 700 C300 600 500 700 800 650 C1100 600 1300 700 1600 650 L1600 900 L0 900 Z" fill="#d1fae5" opacity="0.9" />
+  <path d="M0 760 C300 680 600 760 900 720 C1200 680 1500 760 1600 740 L1600 900 L0 900 Z" fill="#bbf7d0" opacity="0.85" />
+
+  <!-- subtle clouds -->
+  <g fill="#ffffff" opacity="0.85" filter="url(#f)">
+    <ellipse cx="420" cy="170" rx="72" ry="36" />
+    <ellipse cx="470" cy="160" rx="92" ry="46" />
+    <ellipse cx="520" cy="170" rx="68" ry="34" />
+
+    <ellipse cx="900" cy="120" rx="58" ry="30" />
+    <ellipse cx="940" cy="110" rx="78" ry="40" />
+    <ellipse cx="980" cy="120" rx="56" ry="28" />
+  </g>
+
+  <!-- faint texture -->
+  <g opacity="0.06">
+    <rect width="100%" height="100%" fill="#000" />
+  </g>
+</svg>
